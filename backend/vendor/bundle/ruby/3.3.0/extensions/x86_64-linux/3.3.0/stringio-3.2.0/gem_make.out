@@ -1,0 +1,19 @@
+current directory: /rails/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+/usr/local/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /rails/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260805-6-iw907a sitelibdir\=./.gem.20260805-6-iw907a clean
+
+current directory: /rails/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260805-6-iw907a sitelibdir\=./.gem.20260805-6-iw907a
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /rails/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260805-6-iw907a sitelibdir\=./.gem.20260805-6-iw907a install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20260805-6-iw907a
+
+current directory: /rails/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260805-6-iw907a sitelibdir\=./.gem.20260805-6-iw907a clean
