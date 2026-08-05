@@ -9,7 +9,7 @@ WORKDIR /rails
 
 # Install base packages
 RUN apt-get update -qq && \
-    apt-get install --no-install-recommends -y build-essential ca-certificates default-mysql-client default-libmysqlclient-dev git && \
+    apt-get install --no-install-recommends -y build-essential ca-certificates default-mysql-client default-libmysqlclient-dev libyaml-dev git && \
     rm -rf /var/lib/apt/lists /var/cache/apt/archives
 
 # Install application gems
@@ -22,6 +22,11 @@ RUN bundle config set --local deployment 'false' && \
 
 # Copy application code
 COPY . .
+
+# Normalize line endings and ensure the entrypoint is executable (Windows
+# checkouts can introduce CRLF endings, which break the shebang in Linux)
+RUN sed -i 's/\r$//' /rails/bin/docker-entrypoint && \
+    chmod +x /rails/bin/docker-entrypoint
 
 # Precompile bootsnap code for faster boot times
 RUN bundle exec bootsnap precompile --gemfile app/ lib/

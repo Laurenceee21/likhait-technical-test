@@ -57,7 +57,10 @@ export function CalendarExpenseTable({
   };
 
   const handleUpdate = async (data: ExpenseFormData) => {
+    console.log("Updating with:", data);
+  
     if (!editingExpense) return;
+  
     try {
       await updateExpense(editingExpense.id, data);
       setIsEditModalOpen(false);
