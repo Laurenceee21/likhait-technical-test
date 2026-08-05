@@ -1,0 +1,1 @@
+expense_system_backend  | /bin/bash: -: invalid option
